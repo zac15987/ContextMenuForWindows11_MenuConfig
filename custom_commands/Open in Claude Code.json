@@ -1,0 +1,14 @@
+{
+  "title": "Open in Claude Code",
+  "exe": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+  "param": "-NoExit -Command \"Set-Location -LiteralPath '{path}'; claude\"",
+  "icon": "%USERPROFILE%\\.local\\bin\\claude.exe",
+  "acceptExts": "",
+  "acceptDirectory": true,
+  "acceptDirectoryFlag": 0,
+  "acceptFile": false,
+  "acceptMultipleFilesFlag": 0,
+  "pathDelimiter": "",
+  "paramForMultipleFiles": "",
+  "index": 0
+}

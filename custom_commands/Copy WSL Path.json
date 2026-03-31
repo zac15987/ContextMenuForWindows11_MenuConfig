@@ -1,0 +1,14 @@
+{
+  "title": "Copy WSL Path",
+  "exe": "powershell.exe",
+  "param": "-NoProfile -Command \"$p='{path}'; $drive=$p.Substring(0,1).ToLower(); $rest=$p.Substring(2).Replace('\\','/'); Set-Clipboard ('/mnt/'+$drive+$rest)\"",
+  "icon": "",
+  "acceptExts": "",
+  "acceptDirectory": true,
+  "acceptDirectoryFlag": 0,
+  "acceptFile": true,
+  "acceptMultipleFilesFlag": 0,
+  "pathDelimiter": "",
+  "paramForMultipleFiles": "",
+  "index": 0
+}
